@@ -1,0 +1,26 @@
+{
+  "name": "gchat-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Google Chat integration",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "gchat-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": ["mcp", "google-chat", "chat"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
