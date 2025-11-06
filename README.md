@@ -21,9 +21,22 @@ MCP server for Google Chat integration with Claude Code. Read and write messages
 
 1. **Get Google OAuth Credentials**
    - Go to [Google Cloud Console](https://console.cloud.google.com/)
-   - Enable Google Chat API (APIs & Services > Library)
-   - Create OAuth client ID (APIs & Services > Credentials)
-   - Choose "Desktop app" and download as `credentials.json`
+   - Create a new project or select an existing one
+   - Enable the Google Chat API:
+     - Navigate to "APIs & Services" > "Library"
+     - Search for "Google Chat API"
+     - Click "Enable"
+   - Configure OAuth consent screen (if not already done):
+     - Go to "APIs & Services" > "OAuth consent screen"
+     - Choose "External" user type and click "Create"
+     - Fill in required fields (App name, User support email, Developer email)
+     - Click "Save and Continue" through the scopes and test users sections
+   - Create OAuth credentials:
+     - Go to "APIs & Services" > "Credentials"
+     - Click "Create Credentials" > "OAuth client ID"
+     - Choose "Desktop app" as the application type
+     - Click "Create" and download the JSON file
+     - Save it as `credentials.json` in this project's root directory
 
 2. **Install and Build**
    ```bash
